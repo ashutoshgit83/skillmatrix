@@ -1,0 +1,9 @@
+ID;associate_ID;projectName;clientName;role;startDate;endDate;isCurrent;projectType;sapModules;technologies;description;teamSize
+b1000001-0001-0001-0001-000000000001;11111111-1111-1111-1111-111111111111;S/4HANA Migration;Global Corp;Technical Lead;2024-06-01;;true;Migration;MM, SD, FI;ABAP, Fiori, HANA;ECC to S/4HANA migration project;25
+b1000001-0001-0001-0001-000000000002;11111111-1111-1111-1111-111111111111;SAP MM Enhancement;Tech Solutions;Developer;2022-01-01;2024-05-31;false;Enhancement;MM;ABAP, CDS;Custom procurement enhancements;10
+b1000001-0001-0001-0001-000000000003;22222222-2222-2222-2222-222222222222;BTP Integration Suite;FinTech Co;Lead Developer;2025-01-01;;true;Integration;FI, CO;CAP, BTP, CPI;Cloud integration platform;15
+b1000001-0001-0001-0001-000000000004;22222222-2222-2222-2222-222222222222;Fiori Apps Development;RetailMax;Senior Developer;2023-03-01;2024-12-31;false;Enhancement;;Fiori, SAPUI5, RAP;Custom Fiori applications;8
+b1000001-0001-0001-0001-000000000005;33333333-3333-3333-3333-333333333333;Cloud Migration;AutoCorp;Solution Architect;2025-06-01;;true;Migration;All;BTP, HANA, CAP;Full cloud transformation;40
+b1000001-0001-0001-0001-000000000006;44444444-4444-4444-4444-444444444444;EWM Implementation;LogiCorp;Consultant;2025-03-01;;true;Implementation;EWM, WM;ABAP, Fiori;Greenfield EWM implementation;20
+b1000001-0001-0001-0001-000000000007;55555555-5555-5555-5555-555555555555;CAP Microservices;BankPlus;Technical Architect;2024-09-01;;true;Implementation;;CAP, BTP, Kyma;Microservices architecture on BTP;12
+b1000001-0001-0001-0001-000000000008;77777777-7777-7777-7777-777777777777;S/4HANA Rollout;GlobalPharma;Project Manager;2025-02-01;;true;Rollout;FI, CO, MM, SD;ABAP, Fiori;Multi-country rollout;50

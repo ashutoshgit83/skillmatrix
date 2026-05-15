@@ -1,0 +1,9 @@
+ID;employeeId;firstName;lastName;email;designation;department;location;yearsOfExperience;currentProject;manager;status
+11111111-1111-1111-1111-111111111111;EMP001;Rahul;Sharma;rahul.sharma@company.com;Senior Consultant;SAP Practice;Bangalore;8;S/4HANA Migration;Anil Kumar;Active
+22222222-2222-2222-2222-222222222222;EMP002;Priya;Patel;priya.patel@company.com;Lead Developer;SAP Practice;Hyderabad;12;BTP Integration;Anil Kumar;Active
+33333333-3333-3333-3333-333333333333;EMP003;Amit;Singh;amit.singh@company.com;Solution Architect;Digital Transformation;Pune;15;Cloud Migration;Suresh Reddy;Active
+44444444-4444-4444-4444-444444444444;EMP004;Sneha;Reddy;sneha.reddy@company.com;Consultant;SAP Practice;Chennai;5;EWM Implementation;Anil Kumar;Active
+55555555-5555-5555-5555-555555555555;EMP005;Vikram;Joshi;vikram.joshi@company.com;Technical Architect;Cloud Engineering;Mumbai;10;CAP Development;Suresh Reddy;Active
+66666666-6666-6666-6666-666666666666;EMP006;Anita;Gupta;anita.gupta@company.com;Senior Developer;SAP Practice;Bangalore;7;Fiori Apps;Anil Kumar;OnLeave
+77777777-7777-7777-7777-777777777777;EMP007;Ravi;Kumar;ravi.kumar@company.com;Project Manager;Enterprise Applications;Walldorf;14;S/4HANA Rollout;Suresh Reddy;Active
+88888888-8888-8888-8888-888888888888;EMP008;Meera;Nair;meera.nair@company.com;Junior Consultant;SAP Practice;Bangalore;2;Support Project;Anil Kumar;Active

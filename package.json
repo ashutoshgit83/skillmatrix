@@ -1,0 +1,79 @@
+{
+  "name": "skill_matrix",
+  "version": "1.0.0",
+  "description": "CAP project: skill_matrix",
+  "scripts": {
+    "start": "cds watch",
+    "build": "cds build",
+    "watch": "cds watch --with-mocks --in-memory",
+    "deploy": "cds deploy",
+    "test": "npm run jest",
+    "jest": "jest",
+    "postinstall": "patch-package",
+    "cds-urlify": "node ../../scripts/urlify.js",
+    "generate-fiori": "node ../../fiori_cli_tool/headless.mjs ../../fiori_cli_tool/headless.json",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "watch-associates": "cds watch --open skill.matrix.associates/index.html?sap-ui-xx-viewCache=false --livereload false"
+  },
+  "dependencies": {
+    "@cap-js/hana": "^1.0.0",
+    "@cap-js/sqlite": "^1.11.1",
+    "@sap-cloud-sdk/connectivity": "^3.x",
+    "@sap-cloud-sdk/http-client": "^3.x",
+    "@sap-cloud-sdk/resilience": "^3.x",
+    "@sap-cloud-sdk/util": "^3.x",
+    "@sap/cds": "^8.9.10",
+    "ajv": "^8.20.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.x",
+    "cds-plugin-ui5": "^0.13.0",
+    "eslint": "^8.x",
+    "jest": "^29.x",
+    "newman": "^6.x",
+    "nodemon": "^3.x",
+    "patch-package": "^8.x",
+    "prettier": "^3.x"
+  },
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "sql"
+      }
+    },
+    "[development]": {
+      "requires": {
+        "db": {
+          "kind": "sqlite",
+          "credentials": {
+            "url": ":memory:"
+          }
+        }
+      }
+    },
+    "[hybrid]": {
+      "requires": {
+        "db": {
+          "kind": "hana-cloud",
+          "impl": "@cap-js/hana"
+        }
+      }
+    },
+    "[production]": {
+      "requires": {
+        "db": {
+          "kind": "hana-cloud",
+          "impl": "@cap-js/hana"
+        }
+      }
+    }
+  },
+  "workspaces": [
+    "app/*"
+  ],
+  "sapux": [
+    "app/associates"
+  ]
+}

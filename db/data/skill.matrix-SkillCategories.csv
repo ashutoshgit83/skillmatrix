@@ -1,0 +1,13 @@
+ID;code;description
+1;ABAP Development;ABAP, ABAP OO, RAP, CDS, AMDP
+2;SAP Fiori/UI5;Fiori Elements, SAPUI5, Fiori Launchpad
+3;SAP BTP;Cloud Foundry, Kyma, Integration Suite
+4;S/4HANA Functional;MM, SD, FI, CO, PP, PM, QM, WM, EWM
+5;SAP HANA;HANA Modeling, SQLScript, Calculation Views
+6;SAP Integration;PI/PO, CPI, AIF, IDoc, RFC, BAPI
+7;SAP Analytics;BW/4HANA, SAC, Embedded Analytics
+8;SAP Basis;System Administration, Transport Management
+9;CAP Development;Node.js, Java, CDS, OData Services
+10;SAP Security;Roles, Authorizations, GRC
+11;SAP Testing;Unit Testing, Integration Testing, CBTA
+12;Project Management;ACTIVATE, Agile, SAP Solution Manager

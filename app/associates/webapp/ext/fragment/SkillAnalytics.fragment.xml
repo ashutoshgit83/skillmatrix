@@ -1,0 +1,50 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:viz="sap.viz.ui5.controls"
+    xmlns:vizData="sap.viz.ui5.data"
+    xmlns:vizFeeds="sap.viz.ui5.controls.common.feeds">
+  <VBox class="sapUiSmallMargin">
+    <Title text="Skills Analytics" level="H4" class="sapUiSmallMarginBottom"/>
+    <HBox justifyContent="SpaceBetween">
+      <VBox width="48%">
+        <viz:VizFrame id="opSkillCatChart" width="100%" height="250px" vizType="donut"
+            vizProperties="{title: {text: 'Skills by Category', visible: true}, plotArea: {dataLabel: {visible: true}}, legend: {visible: true}}">
+          <viz:dataset>
+            <vizData:FlattenedDataset data="{/}">
+              <vizData:dimensions>
+                <vizData:DimensionDefinition name="Category" value="{category}"/>
+              </vizData:dimensions>
+              <vizData:measures>
+                <vizData:MeasureDefinition name="Count" value="{count}"/>
+              </vizData:measures>
+            </vizData:FlattenedDataset>
+          </viz:dataset>
+          <viz:feeds>
+            <vizFeeds:FeedItem uid="color" type="Dimension" values="Category"/>
+            <vizFeeds:FeedItem uid="size" type="Measure" values="Count"/>
+          </viz:feeds>
+        </viz:VizFrame>
+      </VBox>
+      <VBox width="48%">
+        <viz:VizFrame id="opProfChart" width="100%" height="250px" vizType="bar"
+            vizProperties="{title: {text: 'Proficiency Distribution', visible: true}, plotArea: {dataLabel: {visible: true}}, legend: {visible: false}}">
+          <viz:dataset>
+            <vizData:FlattenedDataset data="{/}">
+              <vizData:dimensions>
+                <vizData:DimensionDefinition name="Level" value="{level}"/>
+              </vizData:dimensions>
+              <vizData:measures>
+                <vizData:MeasureDefinition name="Count" value="{count}"/>
+              </vizData:measures>
+            </vizData:FlattenedDataset>
+          </viz:dataset>
+          <viz:feeds>
+            <vizFeeds:FeedItem uid="categoryAxis" type="Dimension" values="Level"/>
+            <vizFeeds:FeedItem uid="valueAxis" type="Measure" values="Count"/>
+          </viz:feeds>
+        </viz:VizFrame>
+      </VBox>
+    </HBox>
+  </VBox>
+</core:FragmentDefinition>

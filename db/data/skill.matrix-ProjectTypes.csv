@@ -1,0 +1,8 @@
+ID;code;description
+1;Implementation;New SAP Implementation
+2;Support;Application Maintenance & Support
+3;Migration;System Migration (ECC to S/4HANA)
+4;Upgrade;System Upgrade
+5;Rollout;Global/Regional Rollout
+6;Enhancement;Custom Development & Enhancement
+7;Integration;System Integration Project
